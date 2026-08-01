@@ -1,0 +1,18 @@
+.products {
+  max-width: 1200px;
+  margin: 1rem auto 3rem;
+  padding: 0 2rem;
+}
+
+.products__title {
+  font-size: 1.8rem;
+  color: #1f4123;
+  margin-bottom: 1.4rem;
+  text-align: center;
+}
+
+.products__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.4rem;
+}
